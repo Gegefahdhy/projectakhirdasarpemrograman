@@ -1,0 +1,20 @@
+[
+    {
+        "kode": "B001",
+        "judul": "Filosofi Teras",
+        "penulis": "Henry Manampiring",
+        "stok": 5
+    },
+    {
+        "kode": "B002",
+        "judul": "Clean Code",
+        "penulis": "Robert C. Martin",
+        "stok": 0
+    },
+    {
+        "kode": "B003",
+        "judul": "Algoritma & Pemrograman",
+        "penulis": "Rinaldi Munir",
+        "stok": 0
+    }
+]

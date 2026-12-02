@@ -1,0 +1,14 @@
+[
+    {
+        "username": "admin",
+        "password": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+        "nama": "Administrator",
+        "role": "admin"
+    },
+    {
+        "username": "ggwp",
+        "password": "1ad25d0002690dc02e2708a297d8c9df1f160d376f663309cc261c7c921367e7",
+        "nama": "jajaj",
+        "role": "pembaca"
+    }
+]

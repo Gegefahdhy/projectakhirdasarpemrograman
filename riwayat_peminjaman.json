@@ -1,0 +1,113 @@
+[
+    {
+        "id_trx": "TRX001",
+        "kode_buku": "B001",
+        "judul_buku": "Filosofi Teras",
+        "peminjam": "fahdhy",
+        "tanggal_pinjam": "2026-11-22",
+        "tanggal_kembali": "2026-11-22",
+        "status": "Dikembalikan",
+        "denda": 0
+    },
+    {
+        "id_trx": "TRX002",
+        "kode_buku": "B001",
+        "judul_buku": "Filosofi Teras",
+        "peminjam": "FAHDY",
+        "tanggal_pinjam": "2026-11-22",
+        "tanggal_kembali": "2026-11-22",
+        "status": "Dikembalikan",
+        "denda": 0
+    },
+    {
+        "id_trx": "TRX003",
+        "kode_buku": "B003",
+        "judul_buku": "Algoritma & Pemrograman",
+        "peminjam": "anang",
+        "waktu_pinjam": "2026-11-22 18:06:37",
+        "tanggal_kembali": null,
+        "status": "Dipinjam",
+        "denda": 0
+    },
+    {
+        "id_trx": "TRX004",
+        "kode_buku": "B003",
+        "judul_buku": "Algoritma & Pemrograman",
+        "peminjam": "ANANG",
+        "waktu_pinjam": "2026-11-22 18:15:03",
+        "waktu_kembali": null,
+        "status": "Dipinjam",
+        "denda": 0
+    },
+    {
+        "id_trx": "TRX005",
+        "kode_buku": "B002",
+        "judul_buku": "Clean Code",
+        "peminjam": "ANANG",
+        "waktu_pinjam": "2026-11-22 18:20:46",
+        "waktu_kembali": null,
+        "status": "Dipinjam",
+        "denda": 0
+    },
+    {
+        "id_trx": "TRX006",
+        "kode_buku": "B003",
+        "judul_buku": "Algoritma & Pemrograman",
+        "peminjam": "tayafiq",
+        "waktu_pinjam": "2026-11-22 18:22:45",
+        "waktu_kembali": null,
+        "status": "Dipinjam",
+        "denda": 0
+    },
+    {
+        "id_trx": "TRX007",
+        "kode_buku": "B001",
+        "judul_buku": "Filosofi Teras",
+        "peminjam": "taufiq",
+        "waktu_pinjam": "2026-11-22 18:24:45",
+        "waktu_kembali": null,
+        "status": "Dipinjam",
+        "denda": 0
+    },
+    {
+        "id_trx": "TRX008",
+        "kode_buku": "B002",
+        "judul_buku": "Clean Code",
+        "peminjam": "topek",
+        "waktu_pinjam": "2026-11-22 18:37:41",
+        "waktu_kembali": null,
+        "status": "Dipinjam",
+        "denda": 0
+    },
+    {
+        "id_trx": "TRX009",
+        "kode_buku": "B003",
+        "judul_buku": "Algoritma & Pemrograman",
+        "peminjam": "fahdhy",
+        "tanggal_pinjam": "2026-11-27",
+        "tanggal_kembali": null,
+        "status": "Dipinjam",
+        "denda": 0
+    },
+    {
+        "id_trx": "TRX010",
+        "kode_buku": "B001",
+        "judul_buku": "Filosofi Teras",
+        "peminjam": "gila",
+        "tanggal_pinjam": "2026-11-27 07:32:34",
+        "tanggal_kembali": "2026-11-27 07:35:32",
+        "status": "Dikembalikan",
+        "denda": 1000
+    },
+    {
+        "id_trx": "TRX011",
+        "kode_buku": "B001",
+        "judul_buku": "Filosofi Teras",
+        "username": "ggwp",
+        "peminjam": "jajaj",
+        "tanggal_pinjam": "2026-12-02 07:03:35",
+        "tanggal_kembali": "2026-12-02 07:05:19",
+        "status": "Dikembalikan",
+        "denda": 0
+    }
+]
